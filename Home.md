@@ -1,0 +1,26 @@
+# Welcome to the CRF2 wiki!
+***
+
+Here I have provided documentation on the code for the new Course Request Form ( CRF2 )
+If you are looking for user-documentation please see: https://crf-doc.readthedocs.io/en/latest/
+
+## Intro
+The CRF2 is a django application that utilizes the [Django REST framework](https://www.django-rest-framework.org/) to build a Web API. 
+I have decided to use this toolkit since it supports:
+* The Web browsable API is a huge usability win for development 
+  * I can easily access the data and see how it it stored.
+* Authentication policies including packages for OAuth1a and OAuth2.
+  * Allows rights based on user type easily
+* Serialization that supports both ORM and non-ORM data sources.
+* Extensive documentation, and great community support.
+
+## Outline
+I have attempted to break down the documentation into these categories. For a full understanding of the application please read the following linearly  
+
+* Architecture Outline 
+- Explains: data flow, user types, briefly URL structure
+* API_documentation 
+- In-depth of URL structure and API methods 
+* Admin Portal documentation ( also contains UI-documentaion )
+*
+
