@@ -1,5 +1,6 @@
 # Welcome to the CRF2 wiki!
-***
+
+The beta version of the app is hosted here: 
 
 Here I have provided documentation on the code for the new Course Request Form ( CRF2 )
 If you are looking for user-documentation please see: https://crf-doc.readthedocs.io/en/latest/
