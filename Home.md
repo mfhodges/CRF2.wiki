@@ -15,7 +15,7 @@ I have decided to use this toolkit since it supports:
 * Serialization that supports both ORM and non-ORM data sources.
 * Extensive documentation, and great community support.
 
-## List of Feature Improvements 
+## :bulb: List of Feature Improvements 
 
 See google spreadsheet [here](https://docs.google.com/spreadsheets/d/1GKGDEY_XoXXvXSSBjOwYJLOUBVhT5HKTTgfQusxitlM/edit#gid=0)
 
