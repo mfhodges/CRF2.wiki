@@ -28,5 +28,5 @@ I have attempted to break down the documentation into these categories. For a fu
   * In-depth of URL structure and API methods 
 * Admin Portal documentation ( also contains UI-documentaion )
 * Communicating with Canvas
-* Logs
+* Logs and Archiving
 * Email Services
