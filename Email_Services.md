@@ -1,1 +1,3 @@
 Content Coming Soon...
+
+https://docs.djangoproject.com/en/dev/topics/email/
