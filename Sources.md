@@ -1,1 +1,6 @@
-Here is a list of resources that I have found to be invaluable in my project
+Here is a list of resources that I have found to be invaluable in my project.
+
+Mostly this is a list of tabs that I have had open for weeks that I really need to close but don't want to lose.
+
+* https://medium.com/backticks-tildes/lets-build-an-api-with-django-rest-framework-32fcf40231e5
+     Nice table of a complete list of all the endpoints implemented in the project. 
