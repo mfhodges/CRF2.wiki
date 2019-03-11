@@ -17,7 +17,7 @@ I have decided to use this toolkit since it supports:
 
 ## :bulb: List of Feature Improvements 
 
-See google spreadsheet [here](https://docs.google.com/spreadsheets/d/1GKGDEY_XoXXvXSSBjOwYJLOUBVhT5HKTTgfQusxitlM/edit#gid=0)
+See google spreadsheet [here](https://docs.google.com/spreadsheets/d/1GKGDEY_XoXXvXSSBjOwYJLOUBVhT5HKTTgfQusxitlM/edit?usp=sharing)
 
 ## Outline
 I have attempted to break down the documentation into these categories. For a full understanding of the application please read the following linearly  
