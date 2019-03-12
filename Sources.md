@@ -7,3 +7,5 @@ Mostly this is a list of tabs that I have had open for weeks that I really need 
 
 * For many days I attempted to have a PUT form but then I realized that this is simply not possible ! https://softwareengineering.stackexchange.com/questions/114156/why-are-there-are-no-put-and-delete-methods-on-html-forms
      * however ajax seems to have gotten around this - https://github.com/tomchristie/ajax-form
+
+* How to 'Clean up' urls - so they are not just db associations - https://stackoverflow.com/questions/21182725/django-rest-framework-filtering-against-query-param
