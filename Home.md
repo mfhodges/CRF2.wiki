@@ -3,7 +3,7 @@
 The beta version of the app is hosted here: 
 
 Here I have provided documentation on the code for the new Course Request Form ( CRF2 )
-If you are looking for user-documentation please see: https://crf-doc.readthedocs.io/en/latest/
+If you are looking for user-documentation please see: < link tba >
 
 ## Intro
 The CRF2 is a django application that utilizes the [Django REST framework](https://www.django-rest-framework.org/) to build a Web API. 
