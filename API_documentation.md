@@ -3,7 +3,7 @@ content coming soon...
 # APIs used
 - OpenData ( registrar )
 - CRF ( I created 😎 )
-- Canvas ( doc [here](https://canvas.instructure.com/doc/api/) 
+- Canvas ( doc [here](https://canvas.instructure.com/doc/api/) )
 
 
 ## OpenData
