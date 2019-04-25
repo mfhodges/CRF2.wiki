@@ -1,6 +1,6 @@
 content coming soon...
 
-# API's used
+# APIs used
 - OpenData
 - CRF
 - Canvas
