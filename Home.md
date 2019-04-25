@@ -23,7 +23,7 @@ See google spreadsheet [here](https://docs.google.com/spreadsheets/d/1GKGDEY_XoX
 I have attempted to break down the documentation into these categories. For a full understanding of the application please read the following linearly  
 
 * Architecture Outline 
-  * Explains: data flow, user types, briefly URL structure
+  * Explains: data flow, user types, and ...?
 * API_documentation 
   * In-depth of URL structure and API methods 
 * Admin Portal documentation ( also contains UI-documentaion )
