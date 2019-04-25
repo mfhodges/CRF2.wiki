@@ -41,7 +41,16 @@ to add library reserves to your course
 Mostly for Courseware team to make the necessary configurations to your course.
 
 
-## API code
+## Checking if a Course Site already exists in Canvas
+Sometimes a course will be associated with a canvas site not through the CRF. Because of this situation, there must be a process to check if a course already has a course site ( therefore cannot be requested in the CRF ).
+
+This "check" will happen:
+As a course is being created in the CRF ( the course is then marked as requested == True )  
+After a request has been made with the associated course. ( the request is then locked and Courseware Support is notified )  
+Possibly in a nightly process but Maddy does not like the idea of doing that much extra work ...
+
+
+## API wrappers & other fun bits
 https://github.com/ucfopen/canvasapi
 https://github.com/unsupported/canvas/tree/master/api
 
