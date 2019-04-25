@@ -25,7 +25,7 @@ There can be 6 statuses for a Request object
 ## Request Diagram
 <img src="https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/request_process.png">
 
-[link](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/request_process.png) 
+[link to image](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/request_process.png) 
 ***
 sources   
 https://github.com/pshrmn/notes/blob/master/django/models.md
