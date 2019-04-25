@@ -37,9 +37,8 @@ Users have the ability to copy content over from any course that they are listed
 #### Library Services
 to add library reserves to your course
 
-### Additional Instructions
+#### Additional Instructions
 Mostly for Courseware team to make the necessary configurations to your course.
-
 
 ## Checking if a Course Site already exists in Canvas
 Sometimes a course will be associated with a canvas site not through the CRF. Because of this situation, there must be a process to check if a course already has a course site ( therefore cannot be requested in the CRF ).
