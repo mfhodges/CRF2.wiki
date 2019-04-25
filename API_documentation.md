@@ -20,11 +20,11 @@ Here are the capabilities of the "UI" endpoint
 | Endpoint                 | HTTP Method | Response                        |
 |--------------------------|-------------|---------------------------------|
 | courses/                 | GET         | Get all course                  |
-| courses/{course_code}    | GET         | Get a single course             |
+| courses/{course_code}/   | GET         | Get a single course             |
 | requests/                | GET         | Get all request                 |
 | requests/                | POST        | Create a Request                |
-| requests/{course_code}   | GET         | Get a single request            |
-| requests/{course_code}   | PUT         | Edit a single request           |
+| requests/{course_code}/  | GET         | Get a single request            |
+| requests/{course_code}/  | PUT         | Edit a single request           |
 | schools/                 | GET         | Get all schools                 |
 | schools/{abbreviation}/  | GET         | Get a single school             |
 | schools/{abbreviation}/  | PUT         | Edit school ( only visibility ) |
