@@ -5,6 +5,24 @@ Content Coming Soon...
 [What is the hierarchical structure for Canvas accounts?](https://guides.instructure.com/m/4214/l/55343)
 
 
+
+## Creating a Course Site 
+_this breaks down the fields of the form and how they function_
+
+
+### Copying over Content
+Users have the ability to copy content over from any course that they are listed as an Instructor, TA, Designer, or Librarian of. Users also have the ability to specify what content they want to be copied over. The content types are: 
+- course_settings,
+- assignments,
+- external_tools,
+- files,
+- topics,
+- calendar_events,
+- quizzes,
+- wiki_pages,
+- modules,
+- outcomes
+
 ## API code
 https://github.com/ucfopen/canvasapi
 https://github.com/unsupported/canvas/tree/master/api
