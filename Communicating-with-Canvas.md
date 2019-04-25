@@ -7,7 +7,7 @@ Content Coming Soon...
 
 
 ## Creating a Course Site 
-_this breaks down the fields of the form and how they function. Basic course site creation [api doc](https://canvas.instructure.com/doc/api/courses.html#method.courses.create)_
+#### _this breaks down the fields of the form and how they function. Basic course site creation [api doc](https://canvas.instructure.com/doc/api/courses.html#method.courses.create)_
 
 
 ### Cross-listed Courses
