@@ -34,7 +34,8 @@ Here are the capabilities of the "UI" endpoint
 | autoadds/                | GET         | Get all autoadd contacts        |
 | autoadds/                | POST        | Create a new autoadd contact    |
 | autoadds/                | DELETE      | Destroy an autoadd contact      |   
-NOTE: `autoadds/` is only accessible to admins
+
+*NOTE:* `autoadds/` is only accessible to admins
 
 
 The capabilities of the /api/ endpoint support every method but can only be used by admins ( Courseware Support )
