@@ -12,7 +12,7 @@ This is restricted information - therefore this section has purposefully been le
 ## CRF
 There is an OpenAPI documented at /api_doc/ in the site. Using swagger OpenAPI like [here](https://github.com/axnsan12/drf-yasg/). This is not functional but shows all of the capabilities and parameters. 
 
-### CRF API resources
+### CRF API endpoints
 The course/urls.py file also documents this pretty well, if not more accurately 
 
 Here are the capabilities of the "UI" endpoint 
