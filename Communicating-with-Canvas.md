@@ -14,11 +14,19 @@ Content Coming Soon...
 THIS IS NOT IN THE FORM
 If a course is cross-listed, it will be specified in the Course Info. These courses will be associated with one request and be created in one Canvas Site. There is not the ability to request them separately since they will ultimately have the same enrollments. 
 
+##### Specifics of API
+
+
 #### Title Override
 By default, the course site will take the course title provided by the Registrar however, if specified an alternate can be provided.
 
+##### Specifics of API
+
+
 #### Multi-Section Course Sites
 Users have the ability to specify if they would like to group sections of a course into the same site or create a site for an individual section. You can only group in the sections in which you are listed as an instructor. 
+##### Specifics of API
+
 
 #### Copying over Content
 Users have the ability to copy content over from any course that they are listed as an Instructor, TA, Designer, or Librarian. Users also have the ability to specify what content they want to be copied over. The content types are: 
@@ -32,10 +40,17 @@ Users have the ability to copy content over from any course that they are listed
 - wiki_pages,
 - modules,
 - outcomes  
+
+##### Specifics of API
 [api doc](https://canvas.instructure.com/doc/api/courses.html#method.content_imports.copy_course_content)
+
+
 
 #### Library Services
 to add library reserves to your course
+
+##### Specifics of API
+- add an external tool to tabs
 
 #### Additional Instructions
 Mostly for Courseware team to make the necessary configurations to your course.
