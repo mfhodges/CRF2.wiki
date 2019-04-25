@@ -23,7 +23,7 @@ There can be 6 statuses for a Request object
 
 
 ## Request Diagram
-<img src="https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/request_process.png" height=250px >
+<img src="https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/request_process.png">
 
 ***
 sources   
