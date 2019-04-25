@@ -33,7 +33,7 @@ Here are the capabilities of the "UI" endpoint
 | subjects/{abbreviation}/ | PUT         | Edit school ( only visibility ) |
 | autoadds/                | GET         | Get all autoadd contacts        |
 | autoadds/                | POST        | Create a new autoadd contact    |
-| autoadds/                | DELETE      | Destroy an autoadd contact      |
+| autoadds/                | DELETE      | Destroy an autoadd contact      |   
 NOTE: `autoadds/` is only accessible to admins
 
 
