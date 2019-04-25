@@ -16,7 +16,7 @@ This is restricted information - therefore this section has purposefully been le
 
 
 ## Canvas
-
+please see the wiki page [communicating with canvas](https://github.com/Mfhodges/CRF2/wiki/Communicating-with-Canvas)
 
 
 
