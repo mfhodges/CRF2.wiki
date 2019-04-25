@@ -19,6 +19,8 @@ This is restricted information - therefore this section has purposefully been le
 
 
 
+
+<hr>
 https://www.django-rest-framework.org/topics/api-clients/#session-authentication
 
 - session 
