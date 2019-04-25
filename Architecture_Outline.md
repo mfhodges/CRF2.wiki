@@ -6,7 +6,7 @@ One-to-One Relationships
 One-to-one relationships exist when elements in two tables are related, but the relationship is exclusive between one element in the first table and one element in the second table.
 
 # Data Flow 
-![Data Flow and abstract processes](wiki/architecture.jpeg)
+![Data Flow and abstract processes](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/architecture.jpeg)
 
 
 # Request Objects
@@ -24,7 +24,7 @@ There can be 6 statuses for a Request object
 
 ## Request Diagram
 
-![](wiki/request_process.png)
+![](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/request_process.png)
 
 ***
 sources   
