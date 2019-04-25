@@ -7,7 +7,8 @@ content coming soon...
 
 
 ## OpenData
-This is restricted information - therefore this section has purposefully been left blank
+This is restricted information - therefore this section has purposefully been left blank  
+Essentially this serves to collect SRS course information and then use the CRF API to load it into the site.
 
 ## CRF
 There is an OpenAPI documented at /api_doc/ in the site. Using swagger OpenAPI like [here](https://github.com/axnsan12/drf-yasg/). This is not functional but shows all of the capabilities and parameters. 
