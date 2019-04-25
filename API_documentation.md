@@ -10,10 +10,34 @@ content coming soon...
 This is restricted information - therefore this section has purposefully been left blank
 
 ## CRF
+There is an OpenAPI documented at /api_doc/ in the site. Using swagger OpenAPI like [here](https://github.com/axnsan12/drf-yasg/). This is not functional but shows all of the capabilities and parameters. 
 
 ### Table
+The course/urls.py file also documents this pretty well, if not more accurately 
+
+Here are the capabilities of the "UI" endpoint 
+
+| Endpoint                 | HTTP Method | Response                        |
+|--------------------------|-------------|---------------------------------|
+| courses/                 | GET         | Get all course                  |
+| courses/{course_code}    | GET         | Get a single course             |
+| requests/                | GET         | Get all request                 |
+| requests/                | POST        | Create a Request                |
+| requests/{course_code}   | GET         | Get a single request            |
+| requests/{course_code}   | PUT         | Edit a single request           |
+| schools/                 | GET         | Get all schools                 |
+| schools/{abbreviation}/  | GET         | Get a single school             |
+| schools/{abbreviation}/  | PUT         | Edit school ( only visibility ) |
+| subjects/                | GET         | Get all subjects                |
+| subjects/{abbreviation}/ | GET         | Get a single subject            |
+| subjects/{abbreviation}/ | PUT         | Edit school ( only visibility ) |
+| autoadds/                | GET         | Get all autoadd contacts        |
+| autoadds/                | POST        | Create a new autoadd contact    |
+| autoadds/                | DELETE      | Destroy an autoadd contact      |
+NOTE: `autoadds/` is only accessible to admins
 
 
+The capabilities of the /api/ endpoint support every method but can only be used by admins ( Courseware Support )
 
 ## Canvas
 please see the wiki page [communicating with canvas](https://github.com/Mfhodges/CRF2/wiki/Communicating-with-Canvas)
@@ -27,4 +51,3 @@ https://www.django-rest-framework.org/topics/api-clients/#session-authentication
 
 
 
-https://www.django-rest-framework.org/topics/documenting-your-api/#get_docs_view
