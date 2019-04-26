@@ -4,12 +4,17 @@ basic rundown of how it works: https://medium.com/@yehandjoe/celery-4-periodic-t
 
 
 ## Periodic Tasks
-1. Ingesting Courses from the registrar
+1. Ingesting Courses from the registrar ( is this really what is happening? bc it uses the api...
 2. Processing requests
-3. 
+3. Creating Course sites 
+
 
 ## Tasks that are NOT handled with Celery
 - Emailing 
+- Creating Request instances in the CRF
+- Creating anything in the admin portal
+- Creating Autoadd contacts
+- Changing the visibility of School/Courses
 
 
 
