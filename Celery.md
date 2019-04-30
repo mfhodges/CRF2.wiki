@@ -1,4 +1,4 @@
-...Content Coming Soon...
+ :wrench: ***DRAFT*** :pencil:
 
 basic rundown of how it works: https://medium.com/@yehandjoe/celery-4-periodic-task-in-django-9f6b5a8c21c7
 
