@@ -26,8 +26,8 @@ I have attempted to break down the documentation into these categories. For a fu
   * Explains: data flow, user types, and ...?
 * [API_documentation](https://github.com/Mfhodges/CRF2/wiki/API_documentation)
   * In-depth of URL structure/API methods and authentications
-* [Admin Portal documentation](https://github.com/Mfhodges/CRF2/wiki/Admin_Portal) ( also contains UI-documentaion )
-* [Automated Tasks with Celery](https://github.com/Mfhodges/CRF2/wiki/Celery)
 * [Communicating with Canvas](https://github.com/Mfhodges/CRF2/wiki/Communicating-with-Canvas)
+* [Automated Tasks with Celery](https://github.com/Mfhodges/CRF2/wiki/Celery)
 * [Logs and Archiving](https://github.com/Mfhodges/CRF2/wiki/Logs_and_Archiving)
 * [Email Services](https://github.com/Mfhodges/CRF2/wiki/Email_Services)
+* [Admin Portal documentation](https://github.com/Mfhodges/CRF2/wiki/Admin_Portal) ( also contains UI-documentaion )
