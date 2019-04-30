@@ -1,12 +1,19 @@
  :wrench: ***DRAFT*** :pencil:
 
+
+
+# Data Flow 
+![Data Flow and abstract processes](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/architecture.jpeg)
+
+
+# Django Models
+
+@Maddy - please add the diagram here when its finished
+
 This will have a summary of all of the Models...
 
 One-to-One Relationships   
 One-to-one relationships exist when elements in two tables are related, but the relationship is exclusive between one element in the first table and one element in the second table.
-
-# Data Flow 
-![Data Flow and abstract processes](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/architecture.jpeg)
 
 
 # Logging in 
