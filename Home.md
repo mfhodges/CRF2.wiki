@@ -22,11 +22,11 @@ See google spreadsheet [here](https://docs.google.com/spreadsheets/d/1GKGDEY_XoX
 ## Outline
 I have attempted to break down the documentation into these categories. For a full understanding of the application please read the following linearly  
 
-* Architecture Outline 
+* [Architecture Outline](https://github.com/Mfhodges/CRF2/wiki/Architecture_Outline) 
   * Explains: data flow, user types, and ...?
-* API_documentation 
-  * In-depth of URL structure and API methods 
-* Admin Portal documentation ( also contains UI-documentaion )
-* Communicating with Canvas
-* Logs and Archiving
-* Email Services
+* [API_documentation](https://github.com/Mfhodges/CRF2/wiki/API_documentation)
+  * In-depth of URL structure/API methods and authentications
+* [Admin Portal documentation](https://github.com/Mfhodges/CRF2/wiki/Admin_Portal) ( also contains UI-documentaion )
+* [Communicating with Canvas](https://github.com/Mfhodges/CRF2/wiki/Communicating-with-Canvas)
+* [Logs and Archiving](https://github.com/Mfhodges/CRF2/wiki/Logs_and_Archiving)
+* [Email Services](https://github.com/Mfhodges/CRF2/wiki/Email_Services)
