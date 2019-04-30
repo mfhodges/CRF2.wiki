@@ -1,11 +1,12 @@
  :wrench: ***DRAFT*** :pencil:
 
-f085
-&#f085
+\f085
+\&#f085
+
 # Data Flow 
 ![Data Flow and abstract processes](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/architecture.jpeg)
 
-I am handling each "process" ( arrow with  <i class="fas fa-cogs"></i> ) except for the process from Batch Enrollment to Canvas - though if I do not create the course site properly the enrollment will fail. 
+I am handling each "process" ( arrow with ⚙️ ) except for the process from Batch Enrollment to Canvas - though if I do not create the course site properly the enrollment will fail. 
 
 # Django Models
 
