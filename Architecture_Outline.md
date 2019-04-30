@@ -26,12 +26,12 @@ Requests objects have a one to one relationship with course objects. That means 
 
 ## Status
 There can be 6 statuses for a Request object
-1. Submitted - Form has been submitted. Can still be edited by User
-2. Approved - No Canvas Site has already been created (batch update from Submitted ). Request object can no longer be updated by User.
-3. In Process - Canvas Site is being created ( batch update from Approved )
-4. Completed - Canvas Site has been created for the Course
-5. Canceled - Removes the Request -> Course relationship and Archives the request.
-6. Locked - Only Admins can lock requests. Locked requests are not considered in any batch updates 
+1. `Submitted` - Form has been submitted. Can still be edited by User
+2. `Approved` - No Canvas Site has already been created (batch update from Submitted ). Request object can no longer be updated by User.
+3. `In Process` - Canvas Site is being created ( batch update from Approved )
+4. `Completed` - Canvas Site has been created for the Course
+5. `Canceled` - Removes the Request -> Course relationship and Archives the request.
+6. `Locked` - Only Admins can lock requests. Locked requests are not considered in any batch updates 
 
 
 ## Request Diagram
