@@ -1,4 +1,4 @@
-Content Coming Soon...
+ :wrench: ***DRAFT*** :pencil:
 
 # Logging
 https://medium.com/@bencleary/django-scheduled-tasks-queues-part-1-62d6b6dc24f8
