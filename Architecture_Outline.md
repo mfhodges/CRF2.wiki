@@ -1,7 +1,5 @@
  :wrench: ***DRAFT*** :pencil:
 
-\f085
-\&#f085
 
 # Data Flow 
 ![Data Flow and abstract processes](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/architecture.jpeg)
