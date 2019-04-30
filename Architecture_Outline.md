@@ -1,4 +1,4 @@
-Content Coming Soon...
+:wrench: Content Coming Soon...
 
 This will have a summary of all of the Models...
 
@@ -8,6 +8,9 @@ One-to-one relationships exist when elements in two tables are related, but the 
 # Data Flow 
 ![Data Flow and abstract processes](https://raw.githubusercontent.com/Mfhodges/CRF2/master/wiki/architecture.jpeg)
 
+
+# Logging in 
+please see: https://github.com/Mfhodges/CRF2/wiki/Shibboleth
 
 # Request Objects
 Requests objects have a one to one relationship with course objects. That means for every course there can only be one request.
