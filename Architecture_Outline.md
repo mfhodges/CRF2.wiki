@@ -6,7 +6,7 @@
 
 I am handling each "process" ( arrow with ⚙️ ) except for the process from Batch Enrollment to Canvas - though if I do not create the course site properly the enrollment will fail. 
 
-The arrows between the resources ( Opendata → CRF and CRF → Canvas ) are both handled with scheduled scripts which many API calls on both resources. 
+The arrows between the resources ( Opendata → CRF and CRF → Canvas ) are both handled with scheduled scripts which many API calls on both resources. More info on this is in the API doc page
 
 # Django Models
 
