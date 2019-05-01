@@ -12,6 +12,9 @@ For each of these resources I should be builing a python library ( here's a chec
 This is restricted information - therefore this section has purposefully been left blank  
 Essentially this serves to collect SRS course information and then use the CRF API to load it into the site.
 
+##### JUST FOUND OUT ABOUT THIS : https://github.com/pennlabs/penn-sdk-python
+
+
 ## CRF
 There is an OpenAPI documented at /api_doc/ in the site. Using swagger OpenAPI like [here](https://github.com/axnsan12/drf-yasg/). This is not functional but shows all of the capabilities and parameters. 
 
