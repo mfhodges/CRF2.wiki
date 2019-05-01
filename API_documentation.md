@@ -3,7 +3,8 @@
 # APIs used
 - OpenData ( registrar )
 - CRF ( I created 😎 )
-- Canvas ( doc [here](https://canvas.instructure.com/doc/api/) )
+- Canvas ( doc [here](https://canvas.instructure.com/doc/api/) ) 
+  
 For each of these resources I should be builing a python library ( here's a checklist i found to try to make it pretty decent: https://devchecklists.com/python-api-checklist/ )
 
 
