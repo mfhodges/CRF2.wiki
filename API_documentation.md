@@ -46,6 +46,12 @@ Here are the capabilities of the "UI" endpoint
 
 The capabilities of the /api/ endpoint support every method but can only be used by admins ( Courseware Support )
 
+### Pagination 
+By default, each request is paginated by 30 and handled by the query param `page`
+
+### Filtering
+Many of the endpoints support filtering please consult the swagger api documentation (located at `/api_doc/` in the app ) for more information on these parameters
+
 ## Canvas
 please see the wiki page [communicating with canvas](https://github.com/Mfhodges/CRF2/wiki/Communicating-with-Canvas)
 
