@@ -7,7 +7,7 @@ If you are looking for user-documentation please see: < link tba >
 
 ## Intro
 The CRF2 is a django application that utilizes the [Django REST framework](https://www.django-rest-framework.org/) to build a Web API. 
-I have decided to use this toolkit since it supports [source](https://www.django-rest-framework.org/):
+I have decided to use this toolkit since it supports ([source](https://www.django-rest-framework.org/)):
 * The Web browsable API is a huge usability win for development 
   * I can easily access the data and see how it it stored.
 * Authentication policies including packages for OAuth1a and OAuth2.
