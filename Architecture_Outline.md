@@ -10,7 +10,7 @@ The arrows between the resources ( Opendata → CRF and CRF → Canvas ) are bot
 
 # Django Models
 
-@Maddy :raising_hand: - please add the diagram here when its finished
+@Maddy 🙋🏼‍♀️ - please add the diagram here when its finished
 
 This will have a summary of all of the Models...
 
