@@ -8,18 +8,18 @@ Usernames and Passwords are stored in the main config.ini file. If the user alre
 
 
 ##### Add Cached Users
-
+TBA
 
 #### Add Schools/Sub Accounts
-
+TBA
 NOTE: Each Subject needs a School so Schools must be created before the Subjects are
   
 #### Add Subjects
-
+TBA
 
 
 #### Pull Registrar Data from OpenData
-
+TBA
 
 
 <hr>
