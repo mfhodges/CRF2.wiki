@@ -8,4 +8,4 @@ Things that have been removed from current CRF:
 
 New Features:
 - [x] Email notification 
-- [ ] Displayed in Request From 
+- [x] Displayed in Request From 
