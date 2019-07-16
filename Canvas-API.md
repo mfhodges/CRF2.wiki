@@ -3,3 +3,7 @@ All of the celery jobs ( add link to celery job wiki ) leverage the Canvas API. 
 
 The the API calls are to process the Course Site Requests. These Requests are processed in a FIFO order, giving priority to the oldest requests.
 
+
+<hr>
+## Sources
+https://community.canvaslms.com/docs/DOC-8381-api-rate-limiting
