@@ -1,7 +1,5 @@
 # Welcome to the CRF2 wiki!
 
-The beta version of the app is hosted here: https://demo-crf.herokuapp.com/
-
 Here I have provided documentation on the code for the new Course Request Form ( CRF2 )
 If you are looking for user-documentation please see: < link tba >
 
