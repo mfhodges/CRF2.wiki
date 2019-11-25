@@ -1,5 +1,7 @@
  :wrench: ***DRAFT*** :pencil:
 
+Site creation is handled in the `course/tasks.py` and other syncing/reading from Canvas is done in `course/utils.py`
+
 
 ## Canvas Guides
 [What is the hierarchical structure for Canvas accounts?](https://guides.instructure.com/m/4214/l/55343)
