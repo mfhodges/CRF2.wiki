@@ -11,7 +11,6 @@
 
 
 #### Cross-listed Courses
-THIS IS NOT IN THE FORM
 If a course is cross-listed, it will be specified in the Course Info. These courses will be associated with one request and be created in one Canvas Site. There is not the ability to request them separately since they will ultimately have the same enrollments. 
 
 ##### Specifics of API
